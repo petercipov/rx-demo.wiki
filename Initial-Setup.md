@@ -22,9 +22,9 @@ function createGame(targetEl) {
 }());
 ```
 
-There is a simple main anonymous method that constructs dome element for game and then it calls createGame method that creates canvas element, where all game parts are renderend. It contains mario element and ground element.
+There is a simple main anonymous method that constructs dome element for game and then it calls _createGame_ method that creates _canvas_ element, where all game parts are rendered. It contains _mario_ element and _ground_ element.
 
-Paste this code to the javascript frame and press run. Yet nothing amazing happened but we have redered our first static game frame.
+Paste this code to the javascript frame and press run. Yet nothing amazing happened but we have rendered our first static game frame.
 
 
 
